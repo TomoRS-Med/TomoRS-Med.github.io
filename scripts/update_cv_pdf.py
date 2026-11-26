@@ -23,7 +23,7 @@ from docx.enum.text import WD_LINE_SPACING
 ROOT = Path(__file__).resolve().parents[1]
 WORK = ROOT.parent / "tmp/cv-word-rebuilt"
 OUTPUT = ROOT.parent / "output/pdf/Tomohide_R_Sato.pdf"
-VERSION = "November 8, 2026"
+VERSION = "November 26, 2026"
 LATIN = "Liberation Serif"
 JAPANESE = "Noto Serif CJK JP"
 BODY_SIZE = 9.5
