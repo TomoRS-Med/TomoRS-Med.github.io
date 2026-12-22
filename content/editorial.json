@@ -217,7 +217,7 @@
       ],
       "research_full": [
         "私は、睡眠を通して脳状態遷移の原理を理解し、その知見を精神疾患および代謝疾患の理解へと発展させることを目指しています。臨床医学と数理モデルを融合し、多階層にわたる生体ダイナミクスを定量的に記述することで、脳と身体を統合する生理学的原理の解明に取り組んでいます。",
-        "現在、久留米大学病院にて臨床研修を行うとともに、東京大学大学院医学系研究科においてシステムズ薬理学を専攻し、久留米大学分子生命科学研究所にてシステム生物学的研究に従事しています。研究の主軸は睡眠および神経活動の数理モデルであり、神経細胞の発火パターンやイオンダイナミクスに基づいて、睡眠・覚醒といった脳状態がどのように生成され、維持され、遷移するのかを明らかにしようとしています。",
+        "現在、久留米大学病院で臨床研修医として勤務するとともに、東京大学大学院医学系研究科においてシステムズ薬理学を専攻し、久留米大学分子生命科学研究所にてシステム生物学的研究に従事しています。研究の主軸は睡眠および神経活動の数理モデルであり、神経細胞の発火パターンやイオンダイナミクスに基づいて、睡眠・覚醒といった脳状態がどのように生成され、維持され、遷移するのかを明らかにしようとしています。",
         "睡眠研究は、研究のターゲットであると同時に、生体の時間変化を考えるための基盤でもあります。睡眠は神経活動と行動、生理機能の関係を定量的に観察できる数少ない生体現象であり、脳状態遷移の原理を探究するための理想的なモデル系です。私は睡眠から得られた知見を基盤として、精神疾患の背景にある脳状態、ひいては生体状態制御の原理を明らかにしたいと考えています。",
         "睡眠研究では、Na⁺ダイナミクスに着目し、神経細胞のup–down発火パターンやslow-wave oscillationを再現する数理モデルを構築してきました。睡眠を単なる状態分類としてではなく、神経活動、膜電位、イオン濃度、回路結合の相互作用から創発される動的状態として捉えています。また近年は、単一細胞レベルの現象から神経回路全体のダイナミクスへと研究対象を拡張し、脳状態遷移を多階層的に理解することを目指しています。",
         "精神疾患の多くは睡眠異常と深く関連しています。うつ病、双極症、統合失調症などでは睡眠構造や神経活動パターンの変化が認められますが、その背景にある脳ダイナミクスは十分には理解されていません。私は睡眠研究で得られた知見を基盤として、精神疾患を脳状態遷移の異常として捉え直し、神経活動や回路ダイナミクスの観点から理解することを目指しています。症候学的分類にとどまらず、脳状態制御機構の破綻として精神疾患を理解することが、より本質的な病態理解につながると考えています。",
@@ -320,7 +320,7 @@
       "role": "医師・研究者 / ピアニスト",
       "bio": [
         "睡眠や脳状態から疾患の生理まで、生体システムに創発するダイナミクスを研究しています。臨床医学、電気生理学、数理モデルを通して、生命がどのように状態を生み、維持し、変化させるのかを探究しています。",
-        "現在は久留米大学病院の医師として診療に携わりながら、東京大学大学院医学系研究科・システムズ薬理学教室で博士課程に在籍し、久留米大学分子生命科学研究所でドクトラルフェローAとして研究を続けています。"
+        "現在は久留米大学病院の臨床研修医として診療に携わりながら、東京大学大学院医学系研究科・システムズ薬理学教室で博士課程に在籍し、久留米大学分子生命科学研究所でドクトラルフェローAとして研究を続けています。"
       ],
       "research_intro": "睡眠を通して脳状態遷移の原理を理解し、その知見を精神疾患と代謝疾患の理解へつなげる。睡眠研究は、研究のターゲットであると同時に、生体の時間変化を考えるための基盤でもあります。",
       "topics": [
@@ -337,7 +337,7 @@
           "text": "代謝調節や疾患の経過、治療への応答を、時間とともに変化する生体制御の過程として研究しています。状態が維持される期間、緩やかな変化、急激な転換に着目し、その時間経過を定量的に捉えることで、背景にある調節機構の理解を目指しています。"
         }
       ],
-      "piano_intro": "4歳の時からピアノを続けてきました。現在は医師として働きながら演奏を続け、時々舞台で演奏する機会を頂いています。音楽を通して、医療に携わる者として何ができるのかを考えています。",
+      "piano_intro": "4歳の時からピアノを続けてきました。現在は医師として働きながら演奏を続け、時々舞台で演奏する機会を頂いています。音楽を通して、医療に携わる者として何ができるのかを考えています。先天代謝異常症の学会・国際シンポジウムの懇親会での演奏は、臨床や研究で関わる人たちと音楽を分かち合う機会になっています。",
       "lecture_intro": "福岡国際音楽大学「ビジネス最前線」での講演。神経細胞の小さな変化から、脳状態、音楽、人間の経験へ。医学・研究・音楽をつなぐ視点についてお話ししました。"
     },
     "en": {
@@ -347,7 +347,7 @@
           "entries": [
             {
               "date": "2025 Apr - Present",
-              "html": "・The University of Tokyo Graduate School of Medicine Division of Functional Biology Department of Systems Pharmacology (PhD student)<br>・Kurume University Institute of Life Science Department of Systems Biology Doctoral Fellow A<br>・Residency doctor at Kurume University Hospital"
+              "html": "・The University of Tokyo Graduate School of Medicine Division of Functional Biology Department of Systems Pharmacology (PhD student)<br>・Kurume University Institute of Life Science Department of Systems Biology Doctoral Fellow A<br>・Resident physician at Kurume University Hospital"
             },
             {
               "date": "2019 - 2025",
@@ -545,7 +545,7 @@
       ],
       "research_full": [
         "My long-term goal is to understand the principles governing brain-state transitions and to apply these insights to psychiatric and metabolic disorders. By integrating clinical medicine, electrophysiology, and mathematical modeling, I seek to establish a quantitative framework that links neural dynamics, physiology, and disease.",
-        "I am currently a clinical resident at Kurume University Hospital while pursuing doctoral training in Systems Pharmacology at the Graduate School of Medicine, The University of Tokyo, and conducting research in systems biology at the Kurume University Institute of Molecular Life Science. My primary research focuses on mathematical modeling of sleep and neuronal dynamics. In particular, I investigate how brain states such as sleep and wakefulness are generated, maintained, and transitioned through interactions among neuronal firing patterns, ion dynamics, membrane excitability, and network connectivity.",
+        "I am currently a resident physician at Kurume University Hospital while pursuing doctoral training in Systems Pharmacology at the Graduate School of Medicine, The University of Tokyo, and conducting research in systems biology at the Kurume University Institute of Molecular Life Science. My primary research focuses on mathematical modeling of sleep and neuronal dynamics. In particular, I investigate how brain states such as sleep and wakefulness are generated, maintained, and transitioned through interactions among neuronal firing patterns, ion dynamics, membrane excitability, and network connectivity.",
         "Sleep is both a research target and a foundation for understanding how biological systems change over time. Sleep is one of the few biological phenomena in which neural activity, behavior, and physiological regulation can be quantitatively observed across multiple scales. For this reason, I regard sleep as an ideal model system for studying the fundamental principles of brain-state transitions. My aim is not only to understand sleep itself, but also to use sleep as a window into broader mechanisms governing brain function and disease.",
         "In my work on sleep and neuronal dynamics, I have developed mathematical models focusing on Na⁺ dynamics to describe up–down firing patterns and slow-wave oscillations. Rather than treating sleep as a static behavioral or electrophysiological category, I conceptualize it as a dynamic state emerging from interactions among neuronal activity, membrane potentials, ionic concentrations, and neural circuits. More recently, my work has expanded from single-neuron dynamics toward network-level mechanisms underlying state transitions in the sleeping brain.",
         "A major motivation for this work is its relevance to psychiatry. Many psychiatric disorders, including major depression, bipolar disorder, and schizophrenia, are closely associated with abnormalities in sleep architecture and neural activity. However, the dynamical principles linking these phenomena remain poorly understood. I hope to use insights gained from sleep research to reinterpret psychiatric disorders as disorders of brain-state regulation. By studying how neural systems transition between stable and unstable states, I aim to contribute to a mechanistic understanding of psychiatric disease grounded in neural dynamics rather than symptom-based classification alone.",
@@ -569,11 +569,11 @@
             },
             {
               "date": "2024",
-              "html": "Christmas Concert at the Univerisy of Tokyo Hospital"
+              "html": "Christmas Concert at the University of Tokyo Hospital"
             },
             {
               "date": "2017",
-              "html": "Concert at a nursing home (グランケアあざみ野)"
+              "html": "Concert at a nursing home (Grand Care Azamino)"
             },
             {
               "date": "2017",
@@ -586,11 +586,11 @@
           "entries": [
             {
               "date": "2021",
-              "html": "22th Chopin International Piano Competition in Asia Chopinist B category: Gold Prize"
+              "html": "22nd Chopin International Piano Competition in Asia Chopinist B category: Gold Prize"
             },
             {
               "date": "2021",
-              "html": "15th Cecilia International Music Competition category piano undergraduate student : Highest rank"
+              "html": "15th Cecilia International Music Competition, Piano (Undergraduate Student): Highest rank"
             },
             {
               "date": "2017",
@@ -602,7 +602,7 @@
             },
             {
               "date": "2016",
-              "html": "17th Osaka International music competition category amateur superior course: 2nd place"
+              "html": "17th Osaka International Music Competition category amateur superior course: 2nd place"
             },
             {
               "date": "2015",
@@ -614,7 +614,7 @@
             },
             {
               "date": "2013",
-              "html": "23th Japan Classic Music Competition category piano, junior high school student (male): 5th place"
+              "html": "23rd Japan Classic Music Competition category piano, junior high school student (male): 5th place"
             },
             {
               "date": "2009",
@@ -648,7 +648,7 @@
       "role": "Physician-scientist / Pianist",
       "bio": [
         "I investigate emergent dynamics across biological systems, from sleep and brain states to disease physiology. Through clinical medicine, electrophysiology, and mathematical modeling, I explore how biological states are generated, maintained, and transformed.",
-        "I am currently a Doctor at Kurume University Hospital, a PhD student in Systems Pharmacology at the Graduate School of Medicine, The University of Tokyo, and a Doctoral Fellow A at the Kurume University Institute of Molecular Life Science."
+        "I am currently a resident physician at Kurume University Hospital, a PhD student in Systems Pharmacology at the Graduate School of Medicine, The University of Tokyo, and a Doctoral Fellow A at the Kurume University Institute of Molecular Life Science."
       ],
       "research_intro": "Understanding the principles of brain-state transitions through sleep, and connecting those insights to psychiatric and metabolic disorders. Sleep is both a research target and a foundation for understanding how biological systems change over time.",
       "topics": [
@@ -665,7 +665,7 @@
           "text": "I study metabolic regulation, disease progression, and responses to treatment as processes of biological regulation that unfold over time. By quantifying the time courses of sustained states, gradual changes, and abrupt transitions, I aim to understand the regulatory mechanisms that underlie them."
         }
       ],
-      "piano_intro": "I have played the piano since the age of four. Alongside my work as a physician, I continue to perform and occasionally have the opportunity to play on stage. I am interested in how music can contribute to medicine and to the people it serves.",
+      "piano_intro": "I have played the piano since the age of four. Alongside my work as a physician, I continue to perform and occasionally have the opportunity to play on stage. I am interested in how music can contribute to medicine and to the people it serves. Performing at medical gatherings, including the 2026 banquet of the Japanese Society for Inherited Metabolic Diseases and the Asian Symposium, is one way I bring music into the communities I work with as a physician and researcher.",
       "lecture_intro": "A lecture for the “Frontiers of Business” course at Fukuoka International College of Music. From small changes in neurons to brain states, music, and human experience, I explore the connections among medicine, research, and music."
     }
   },
@@ -673,7 +673,7 @@
     {
       "year": "2026",
       "title": "Successful use of LDL apheresis in cyclosporine-resistant nephrotic syndrome: a case report with mechanistic insights.",
-      "authors": "Sato TR, Chinami Hori, Yuusei Wada, Nakano Kaoru, Gou Kodama, Kensei Taguchi, Ryo Shibata, Kei Fukami.",
+      "authors": "Sato TR, Chinami Hori, Yuusei Wada, Kaoru Nakano, Gou Kodama, Kensei Taguchi, Ryo Shibata, Kei Fukami.",
       "journal": "Kidney International Reports",
       "url": "https://www.kireports.org/article/S2468-0249(26)00543-7/fulltext"
     },
