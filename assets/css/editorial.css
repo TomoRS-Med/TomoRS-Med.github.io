@@ -312,3 +312,11 @@ body:lang(ja){font-size:15px;line-height:2}
   .hero-title h1{letter-spacing:-.04em}
   .hero-title h1:lang(ja){letter-spacing:-.04em}
 }
+
+/* Seamless monochrome hero; keep the original emblem image intact. */
+.hero-stage{background:#000}
+.hero-science img{
+  mix-blend-mode:normal;
+  -webkit-mask-image:radial-gradient(circle closest-side, #000 0%, #000 81%, transparent 99%);
+  mask-image:radial-gradient(circle closest-side, #000 0%, #000 81%, transparent 99%);
+}
