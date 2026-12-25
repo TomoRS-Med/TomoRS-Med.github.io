@@ -320,3 +320,9 @@ body:lang(ja){font-size:15px;line-height:2}
   -webkit-mask-image:radial-gradient(circle closest-side, #000 0%, #000 81%, transparent 99%);
   mask-image:radial-gradient(circle closest-side, #000 0%, #000 81%, transparent 99%);
 }
+
+/* Text-only introduction on the English and Japanese homepages. */
+@media(min-width:701px){
+  .hero-layout--text-only{grid-template-columns:minmax(0,1fr);min-height:360px;gap:0}
+  .hero-layout--text-only .hero-title h1{max-width:100%}
+}
