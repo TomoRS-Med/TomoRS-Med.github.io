@@ -331,11 +331,11 @@ body:lang(ja){font-size:15px;line-height:2}
 }
 
 /* Personal identity: a randomly selected static emblem alongside the name. */
-.hero-name-row{display:grid;grid-template-columns:minmax(0,1fr) clamp(110px,14vw,176px);gap:clamp(14px,3vw,42px);align-items:center}
+.hero-name-row{display:grid;grid-template-columns:minmax(0,1fr) clamp(120px,17vw,230px);gap:clamp(14px,3vw,42px);align-items:center}
 .hero-name-row h1{min-width:0}
 .hero-emblem{display:block;width:100%;aspect-ratio:1;background-color:#000;background-image:url('/assets/img/trs-identity-emblems-20261226.png');background-size:300% 200%;background-position:0 0;background-repeat:no-repeat;justify-self:end}
 @media(max-width:700px){
-  .hero-name-row{grid-template-columns:minmax(0,1fr) clamp(70px,19vw,110px);gap:12px;align-items:center}
-  .hero-name-row h1,.hero-name-row h1:lang(ja){font-size:clamp(32px,8.5vw,58px);line-height:1.06;overflow-wrap:normal}
+  .hero-name-row{grid-template-columns:minmax(0,1fr) clamp(76px,23vw,126px);gap:12px;align-items:center}
+  .hero-name-row h1,.hero-name-row h1:lang(ja){font-size:clamp(31px,8vw,58px);line-height:1.06;overflow-wrap:normal}
 }
 @media print{.hero-emblem{display:none}.hero-name-row{display:block}}
