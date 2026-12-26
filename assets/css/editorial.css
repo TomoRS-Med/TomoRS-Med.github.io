@@ -339,3 +339,8 @@ body:lang(ja){font-size:15px;line-height:2}
   .hero-name-row h1,.hero-name-row h1:lang(ja){font-size:clamp(31px,8vw,58px);line-height:1.06;overflow-wrap:normal}
 }
 @media print{.hero-emblem{display:none}.hero-name-row{display:block}}
+
+/* Group several concerts under the same year with the CV's bullet style. */
+.timeline-bullets{list-style:disc;margin:0;padding-inline-start:1.15em}
+.timeline-bullets li::marker{content:"・ ";color:var(--ink)}
+.timeline-bullets li+li{margin-top:4px}
