@@ -81,7 +81,7 @@ img { display: block; max-width: 100%; height: auto; }
 .performance-link { margin-top: 36px; }
 .performance-link p { font-size: 12px; color: var(--muted); margin-top: 10px; }
 .lecture-image { display: block; margin-bottom: 29px; }
-.lecture-image img { width: 100%; aspect-ratio: 16/9; object-fit: contain; background: #090b12; }
+.lecture-image img { width: 100%; aspect-ratio: 16/9; object-fit: contain; background: #000; }
 .eyebrow { font-size: 11px; letter-spacing: .07em; color: var(--muted); line-height: 1.8; }
 .lecture-title { font: 400 36px/1.2 var(--serif); margin-top: 13px; margin-bottom: 23px; }
 .lecture-title + p { margin-top: 0; margin-bottom: 26px; }
@@ -205,23 +205,23 @@ img { display: block; max-width: 100%; height: auto; }
 /* Nocturne — December 2026 preview. Static, understated editorial design. */
 :root{
   color-scheme: dark;
-  --ink:#f0eee9; --muted:#a9b0bb; --line:#303943; --paper:#111820;
-  --accent:#c4af88; --soft:#19232d;
+  --ink:#f0eee9; --muted:#a9b0bb; --line:#303943; --paper:#000;
+  --accent:#c4af88; --soft:#000;
   --serif: "Iowan Old Style","Baskerville","Times New Roman","Yu Mincho",YuMincho,"Hiragino Mincho ProN",serif;
   --sans: -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,"Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;
 }
-html{scroll-behavior:auto}
+html{scroll-behavior:auto;background:var(--paper)}
 *,*::before,*::after{animation:none!important;transition:none!important}
 body{font-size:16px;line-height:1.85;background:var(--paper)}
 body:lang(ja){font-size:15px;line-height:2}
-.site-header{background:#111820;border-color:var(--line)}
+.site-header{background:#000;border-color:var(--line)}
 .header-inner{min-height:76px}
 .wordmark{font:400 22px/1.2 var(--serif);letter-spacing:.025em}
 #site-navigation a,.language-switch{letter-spacing:.055em;color:#d3d8de}
 #site-navigation a:hover,.language-switch:hover,.text-link:hover{color:var(--accent)}
-.skip-link{background:#111820;color:var(--ink)}
+.skip-link{background:#000;color:var(--ink)}
 .wrap{max-width:1190px}
-.hero-stage{background:#05080d;border-bottom:1px solid #26313d}
+.hero-stage{background:#000;border-bottom:1px solid #26313d}
 .hero-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.95fr);gap:clamp(28px,5vw,80px);min-height:560px;align-items:center;padding-block:42px 44px}
 .hero-title{padding:28px 0 35px;position:relative}
 .hero-title:before{display:block;content:"";width:48px;height:1px;background:var(--accent);margin-bottom:35px}
@@ -245,7 +245,7 @@ body:lang(ja){font-size:15px;line-height:2}
 .hero-photo{width:100%;margin:34px 0 0;border:1px solid #45505a;overflow:hidden}
 .hero-photo img{width:100%;height:clamp(265px,35vw,440px);object-fit:cover;object-position:center 57%}
 .research-topics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:34px;counter-reset:topics}
-.research-topic{background:#18232e;border:1px solid #333d48;padding:24px 20px 26px;margin:0;counter-increment:topics;min-height:100%}
+.research-topic{background:#000;border:1px solid #333d48;padding:24px 20px 26px;margin:0;counter-increment:topics;min-height:100%}
 .research-topic::before{content:"0" counter(topics);display:block;color:var(--accent);font-size:11px;letter-spacing:.12em;margin-bottom:19px}
 .research-topic h3{font-size:22px;line-height:1.32;margin-bottom:14px}
 .research-topic p{font-size:14px;line-height:1.75}
@@ -259,15 +259,15 @@ body:lang(ja){font-size:15px;line-height:2}
 .piano-photo img{transform:none;object-position:center 68%;object-fit:cover}
 .piano-intro{margin-bottom:28px}
 .small-heading{color:#dfcaa3}
-.cv-banner{border-block:1px solid #434d57;background:#1b2530;padding:30px;margin-top:55px}
+.cv-banner{border-block:1px solid #434d57;background:#000;padding:30px;margin-top:55px}
 .cv-banner p{color:#bbc2cb}
 .site-footer{border-top:1px solid #424c56}
 .footer-name{font-size:30px}
 .document-button{border-color:#7e8b97;color:var(--ink)}
-.document-button:hover{color:var(--ink);background:#253344}
+.document-button:hover{color:var(--accent);background:#000;border-color:var(--accent)}
 .cv-view-button{background:#e3d5bb;color:#171a20}
 .cv-view-button:hover{background:#f2e5cb;color:#171a20}
-.cv-viewer iframe{background:#eee}
+.cv-viewer iframe{background:#000}
 .lecture-slide{gap:36px}
 .slide-image img,.lecture-image img{border:1px solid #333d48}
 .lecture-title{font-size:38px}
