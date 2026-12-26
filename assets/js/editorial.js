@@ -1,5 +1,16 @@
 (() => {
   'use strict';
+  const emblem = document.querySelector('[data-hero-emblem]');
+  if (emblem) {
+    const positions = ['0% 0%', '50% 0%', '100% 0%', '0% 100%', '50% 100%', '100% 100%'];
+    let last = null;
+    try { last = sessionStorage.getItem('trs-home-emblem'); } catch (_) {}
+    const choices = positions.map((_, i) => i).filter(i => String(i) !== last);
+    const selected = choices[Math.floor(Math.random() * choices.length)];
+    emblem.style.backgroundPosition = positions[selected];
+    emblem.dataset.emblemIndex = String(selected);
+    try { sessionStorage.setItem('trs-home-emblem', String(selected)); } catch (_) {}
+  }
   document.documentElement.classList.add('js');
   const navigation = document.getElementById('site-navigation');
   const toggle = document.querySelector('.menu-toggle');
