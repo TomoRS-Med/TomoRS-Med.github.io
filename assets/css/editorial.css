@@ -246,8 +246,8 @@ body:lang(ja){font-size:15px;line-height:2}
 .identity-name{font-size:33px}
 .lead{font-size:27px;line-height:1.47}
 .text-link{color:var(--accent);text-underline-offset:5px;text-decoration-color:#89775a}
-.hero-photo{width:100%;margin:34px 0 0;border:1px solid #45505a;overflow:hidden}
-.hero-photo img{width:100%;height:clamp(265px,35vw,440px);object-fit:cover;object-position:center 57%}
+.hero-photo{width:min(100%,640px);margin:34px auto 0;border:1px solid #45505a;overflow:hidden}
+.hero-photo img{width:100%;height:clamp(245px,29vw,350px);object-fit:cover;object-position:center 57%}
 .research-topics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:34px;counter-reset:topics}
 .research-topic{background:#000;border:1px solid #333d48;padding:24px 20px 26px;margin:0;counter-increment:topics;min-height:100%}
 .research-topic::before{content:"0" counter(topics);display:block;color:var(--accent);font-size:11px;letter-spacing:.12em;margin-bottom:19px}
