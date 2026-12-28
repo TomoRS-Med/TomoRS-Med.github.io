@@ -183,7 +183,7 @@ def home(lang):
     body += section(lang, 'manuscripts', manuscript_list(lang))
     performances, awards, courses = d['piano_sections']
     photo_alt = 'ホールでグランドピアノを演奏する佐藤智英' if lang == 'ja' else 'Tomohide R. Sato playing a grand piano in a concert hall'
-    selected_indexes = [1, 0, 9] if lang == 'ja' else [0, 1, 9]
+    selected_indexes = [1, 0, 2] if lang == 'ja' else [0, 1, 2]
     selected = [awards["entries"][i] for i in selected_indexes]
     remaining = [entry for i, entry in enumerate(awards["entries"]) if i not in selected_indexes]
     selected_title = '主な受賞歴' if lang == 'ja' else 'Selected awards'
