@@ -259,7 +259,8 @@ body:lang(ja){font-size:15px;line-height:2}
 .publication h3{font-size:25px}
 .publication .publication-authors,.publication .publication-journal,.section-content .correspondence,.performance-link p,.eyebrow{color:var(--muted)}
 .publication-journal{font-weight:500}
-.piano-photo{width:100%;aspect-ratio:16/10;border:1px solid #414951}
+.piano-photo{width:min(100%,520px);aspect-ratio:16/10;border:1px solid #414951;margin-inline:auto}
+#piano .performance-link{width:min(100%,520px);margin-inline:auto}
 .piano-photo img{transform:none;object-position:center 68%;object-fit:cover}
 .piano-intro{margin-bottom:28px}
 .small-heading{color:var(--accent)}
