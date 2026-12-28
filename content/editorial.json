@@ -216,16 +216,12 @@
         }
       ],
       "research_full": [
-        "私は、睡眠を通して脳状態遷移の原理を理解し、その知見を精神疾患および代謝疾患の理解へと発展させることを目指しています。臨床医学と数理モデルを融合し、多階層にわたる生体ダイナミクスを定量的に記述することで、脳と身体を統合する生理学的原理の解明に取り組んでいます。",
-        "現在、久留米大学病院で臨床研修医として勤務するとともに、東京大学大学院医学系研究科においてシステムズ薬理学を専攻し、久留米大学分子生命科学研究所にてシステム生物学的研究に従事しています。研究の主軸は睡眠および神経活動の数理モデルであり、神経細胞の発火パターンやイオンダイナミクスに基づいて、睡眠・覚醒といった脳状態がどのように生成され、維持され、遷移するのかを明らかにしようとしています。",
-        "睡眠研究は、研究のターゲットであると同時に、生体の時間変化を考えるための基盤でもあります。睡眠は神経活動と行動、生理機能の関係を定量的に観察できる数少ない生体現象であり、脳状態遷移の原理を探究するための理想的なモデル系です。私は睡眠から得られた知見を基盤として、精神疾患の背景にある脳状態、ひいては生体状態制御の原理を明らかにしたいと考えています。",
-        "睡眠研究では、Na⁺ダイナミクスに着目し、神経細胞のup–down発火パターンやslow-wave oscillationを再現する数理モデルを構築してきました。睡眠を単なる状態分類としてではなく、神経活動、膜電位、イオン濃度、回路結合の相互作用から創発される動的状態として捉えています。また近年は、単一細胞レベルの現象から神経回路全体のダイナミクスへと研究対象を拡張し、脳状態遷移を多階層的に理解することを目指しています。",
-        "精神疾患の多くは睡眠異常と深く関連しています。うつ病、双極症、統合失調症などでは睡眠構造や神経活動パターンの変化が認められますが、その背景にある脳ダイナミクスは十分には理解されていません。私は睡眠研究で得られた知見を基盤として、精神疾患を脳状態遷移の異常として捉え直し、神経活動や回路ダイナミクスの観点から理解することを目指しています。症候学的分類にとどまらず、脳状態制御機構の破綻として精神疾患を理解することが、より本質的な病態理解につながると考えています。",
-        "私の研究は、睡眠・精神機能を支える脳の状態制御から、代謝や全身の生理、疾患の経過へと広がっています。その中心にあるのは、生体の状態が時間の中でどのように維持され、変化するのかという問いです。ある時点の測定値に加え、変化に至る経過、その速さ、治療後の応答や回復の過程を捉えることで、生体の調節機構を理解したいと考えています。",
-        "臨床研究でも、この時間的な視点を重視しています。代謝の変動や治療に伴う応答、長期間を経た疾患の再発、再発後の急速な病態進行など、異なる時間尺度で生じる変化を扱ってきました。細胞の応答から全身の生理、長期の臨床経過まで、そのタイムコースを定量的に捉え、状態の持続と変化を支える仕組みを検討しています。",
-        "これらの研究に一貫しているのは、「生体状態はいかに定義され、いかに遷移し、いかに制御されるのか」という問いです。睡眠、精神活動、代謝応答、薬物応答はいずれも、多階層の相互作用から生じる動的状態の表現型であり、それらを統一的に理解する枠組みを構築したいと考えています。私にとって数理モデルは単なる解析手法ではなく、複雑な生命現象を統一的な言葉で理解するための方法論です。",
-        "今後は、神経活動モデルと臨床データの統合をさらに進め、睡眠、精神疾患、代謝疾患を横断する研究を展開したいと考えています。睡眠をモデル系として脳状態遷移の原理を解明し、その知見を精神疾患や代謝疾患へ展開することで、異なる疾患の背後に存在する共通原理を明らかにしたいと考えています。また、基礎研究で得られる神経活動データと臨床現場で得られる時系列データを接続することで、基礎と臨床を往復しながら新たな疾患理解へと発展させたいと考えています。",
-        "最終的には、睡眠から得られた知見を起点として脳と身体を結ぶ生体ダイナミクスの原理を解明し、精神疾患および代謝疾患の理解と治療に新たな視点を提供できる physician-scientist になることを目標としています。睡眠・精神・代謝を個別の領域としてではなく、一つの統合された生体システムとして理解することで、人の健康と疾患をより深く説明できる理論的基盤を構築したいと考えています。"
+        "私の研究は、睡眠を軸として、脳状態がどのように生成され、維持され、遷移するのかを理解することから始まります。東京大学の上田研究室で、神経細胞の電気生理学的特性と神経回路のダイナミクスを結びつける研究に取り組んでいます。",
+        "睡眠は研究対象であると同時に、脳状態の制御機構を検証するためのモデル系でもあります。睡眠・覚醒に伴う神経活動の変化と、それを調節する睡眠圧との関係を定量的に捉えることで、脳状態の安定性と遷移を支える仕組みを理解したいと考えています。",
+        "これまで、Na⁺ダイナミクスに着目し、神経細胞のup–down発火パターンや徐波振動を再現する数理モデルを構築してきました。膜電位、イオン濃度、イオンチャネル、回路結合の相互作用から生じる神経活動を解析し、モデルから得られた予測を電気生理学的データや睡眠表現型と照合することを重視しています。",
+        "今後は、多様なイオンチャネルの電気生理学的特性を共通の枠組みで定量化し、個々のチャネルが発火パターンにどのように寄与するかを明らかにしたいと考えています。チャネルの発現量や細胞形態などの情報も活用し、分子レベルの特性と細胞固有の発火特性を結びつける数理モデルの構築を目指します。",
+        "さらに、キナーゼをはじめとする細胞内シグナル伝達が、イオンチャネルのコンダクタンスやゲーティング特性をどのように変え、発火頻度、発火間隔、UP/DOWN状態の持続時間などに影響するのかを定量的に検討したいと考えています。多様な分子の寄与を比較し、そこから抽出した機序を実験によって検証することが重要です。",
+        "長期的な目標は、精神疾患の病態を電気生理学的に捉えるための設計原理を明らかにすることです。神経細胞の発火特性やイオンチャネルの特性を多次元のパラメータ空間として表現し、細胞間の分布や多様性も含めて、うつ病、双極症、統合失調症などの病態を定量的に特徴づけることができないかと考えています。睡眠研究で培った数理的・実験的手法を発展させ、分子と神経活動、臨床で観察される精神症状を結びつける理論的基盤を構築したいと考えています。"
       ],
       "piano_sections": [
         {
@@ -319,22 +315,23 @@
       "name": "佐藤智英",
       "role": "医師・研究者 / ピアニスト",
       "bio": [
-        "睡眠や脳状態から疾患の生理まで、生体システムに創発するダイナミクスを研究しています。臨床医学、電気生理学、数理モデルを通して、生命がどのように状態を生み、維持し、変化させるのかを探究しています。",
-        "現在は久留米大学病院の臨床研修医として診療に携わりながら、東京大学大学院医学系研究科・システムズ薬理学教室で博士課程に在籍し、久留米大学分子生命科学研究所でドクトラルフェローAとして研究を続けています。"
+        "睡眠を軸として、脳状態を生み出す神経活動のダイナミクスを研究しています。電気生理学、数理モデル、臨床医学を通して、分子から神経回路、精神疾患へとつながる原理を探究しています。",
+        "現在は久留米大学病院の臨床研修医として診療に携わりながら、東京大学大学院医学系研究科・システムズ薬理学教室で博士課程に在籍し、久留米大学分子生命科学研究所でドクトラルフェローAとして研究を続けています。",
+        "臨床研究では、インスリノーマをはじめとする糖代謝データの解析や、腎疾患・乳癌などの症例研究に取り組んできました。臨床経過や治療への応答を定量的に捉える経験を、研究の問題設定にも生かしています。"
       ],
-      "research_intro": "睡眠を通して脳状態遷移の原理を理解し、その知見を精神疾患と代謝疾患の理解へつなげる。睡眠研究は、研究のターゲットであると同時に、生体の時間変化を考えるための基盤でもあります。",
+      "research_intro": "睡眠をモデル系として、脳状態の生成・維持・遷移を支えるダイナミクスを研究しています。その分子・神経回路レベルの原理を明らかにし、精神疾患の機序の理解へとつなげることを目指しています。",
       "topics": [
         {
           "title": "睡眠と神経ダイナミクス",
           "text": "Na⁺ダイナミクスに着目した数理モデルを用いて、神経細胞のup–down発火パターンと徐波振動を研究しています。単一細胞から神経回路へ、睡眠と覚醒が生じる仕組みを多階層で捉えます。"
         },
         {
-          "title": "脳状態と精神疾患",
-          "text": "睡眠研究で得られた知見を基盤に、精神疾患を脳状態制御の観点から理解することを目指しています。神経活動、回路ダイナミクス、臨床で観察される状態変化を結びつけることが関心の中心です。"
+          "title": "イオンチャネル・シグナル伝達と神経活動",
+          "text": "イオンチャネルの電気生理学的特性を定量化し、チャネルの働きや細胞内シグナル伝達の変化が神経細胞の発火特性に与える影響を、数理モデルと実験によって明らかにしたいと考えています。"
         },
         {
-          "title": "代謝・全身生理と生体のダイナミクス",
-          "text": "代謝調節や疾患の経過、治療への応答を、時間とともに変化する生体制御の過程として研究しています。状態が維持される期間、緩やかな変化、急激な転換に着目し、その時間経過を定量的に捉えることで、背景にある調節機構の理解を目指しています。"
+          "title": "脳状態と精神疾患",
+          "text": "神経細胞の発火特性とそれを規定するイオンチャネルのパラメータを統合し、細胞間の多様性も含めて脳状態を定量的に記述することで、精神疾患の背景にある電気生理学的な原理の解明を目指しています。"
         }
       ],
       "piano_intro": "4歳の時からピアノを続けてきました。現在は医師として働きながら演奏を続け、時々舞台で演奏する機会を頂いています。音楽を通して、医療に携わる者として何ができるのかを考えています。先天代謝異常症の学会・国際シンポジウムの懇親会での演奏は、臨床や研究で関わる人たちと音楽を分かち合う機会になっています。",
@@ -544,16 +541,12 @@
         }
       ],
       "research_full": [
-        "My long-term goal is to understand the principles governing brain-state transitions and to apply these insights to psychiatric and metabolic disorders. By integrating clinical medicine, electrophysiology, and mathematical modeling, I seek to establish a quantitative framework that links neural dynamics, physiology, and disease.",
-        "I am currently a resident physician at Kurume University Hospital while pursuing doctoral training in Systems Pharmacology at the Graduate School of Medicine, The University of Tokyo, and conducting research in systems biology at the Kurume University Institute of Molecular Life Science. My primary research focuses on mathematical modeling of sleep and neuronal dynamics. In particular, I investigate how brain states such as sleep and wakefulness are generated, maintained, and transitioned through interactions among neuronal firing patterns, ion dynamics, membrane excitability, and network connectivity.",
-        "Sleep is both a research target and a foundation for understanding how biological systems change over time. Sleep is one of the few biological phenomena in which neural activity, behavior, and physiological regulation can be quantitatively observed across multiple scales. For this reason, I regard sleep as an ideal model system for studying the fundamental principles of brain-state transitions. My aim is not only to understand sleep itself, but also to use sleep as a window into broader mechanisms governing brain function and disease.",
-        "In my work on sleep and neuronal dynamics, I have developed mathematical models focusing on Na⁺ dynamics to describe up–down firing patterns and slow-wave oscillations. Rather than treating sleep as a static behavioral or electrophysiological category, I conceptualize it as a dynamic state emerging from interactions among neuronal activity, membrane potentials, ionic concentrations, and neural circuits. More recently, my work has expanded from single-neuron dynamics toward network-level mechanisms underlying state transitions in the sleeping brain.",
-        "A major motivation for this work is its relevance to psychiatry. Many psychiatric disorders, including major depression, bipolar disorder, and schizophrenia, are closely associated with abnormalities in sleep architecture and neural activity. However, the dynamical principles linking these phenomena remain poorly understood. I hope to use insights gained from sleep research to reinterpret psychiatric disorders as disorders of brain-state regulation. By studying how neural systems transition between stable and unstable states, I aim to contribute to a mechanistic understanding of psychiatric disease grounded in neural dynamics rather than symptom-based classification alone.",
-        "My research extends from the regulation of brain states underlying sleep and mental function to metabolism, whole-body physiology, and the course of disease. At its core is the question of how biological states are maintained and change over time. Alongside measurements at a single point in time, I seek to characterize the trajectory and rate of change, as well as responses and recovery following treatment, to better understand biological regulation.",
-        "This temporal perspective also guides my clinical research. I have studied changes occurring on different timescales, including metabolic fluctuations, responses to treatment, disease recurrence after long intervals, and rapid progression following recurrence. From cellular responses and whole-body physiology to long-term clinical trajectories, I quantify these time courses to investigate the mechanisms that support the persistence and change of biological states.",
-        "Across all of my work, a central question remains constant: How are biological states defined, how do they transition, and how can they be controlled? Whether studying neuronal activity during sleep, psychiatric symptoms, glucose fluctuations, or therapeutic responses, I view these phenomena as observable manifestations of underlying dynamical processes operating across multiple biological scales. To me, mathematical modeling is not merely an analytical tool, but a common language for understanding complex biological systems.",
-        "Moving forward, I aim to further integrate computational neuroscience, sleep research, psychiatry, and metabolism. By using sleep as a model system to uncover the principles of brain-state transitions, I hope to apply these insights to psychiatric and metabolic disorders and identify mechanisms shared across seemingly distinct diseases. I am particularly interested in connecting neuronal activity data from basic research with clinical time-series datasets, including sleep measurements, hormonal profiles, and metabolic monitoring, thereby creating a bidirectional bridge between basic and clinical science.",
-        "Ultimately, I aspire to become a physician-scientist who uses insights derived from sleep research to understand the biological principles linking the brain and body. By integrating molecular mechanisms, neural circuits, physiology, behavior, and clinical phenotypes, I hope to establish a unified framework for understanding how biological states emerge, transition, and become disrupted in human disease."
+        "My research begins with sleep and the question of how brain states emerge, persist, and transition. In the Ueda Laboratory at The University of Tokyo, I study the relationship between the electrophysiological properties of individual neurons and the dynamics of neural circuits.",
+        "Sleep is both an object of study and a model system for testing mechanisms of brain-state regulation. By quantifying the relationship between neural activity across sleep and wakefulness and the homeostatic regulation of sleep pressure, I aim to understand the mechanisms governing the stability of brain states and transitions between them.",
+        "I have developed mathematical models focusing on Na⁺ dynamics that reproduce neuronal up–down firing patterns and slow-wave oscillations. I study how neural activity arises from interactions among membrane potentials, ionic concentrations, ion channels, and circuit connectivity, and emphasize testing model predictions against electrophysiological data and sleep phenotypes.",
+        "I aim to quantify the electrophysiological properties of diverse ion channels within a common framework and determine how individual channels contribute to firing patterns. By incorporating information such as channel expression and cell morphology, I hope to develop models that connect molecular properties with the intrinsic firing characteristics of individual neurons.",
+        "A further goal is to quantify how intracellular signaling, including kinase activity, alters channel conductances and gating properties, and how these changes affect firing rates, interspike intervals, and UP/DOWN state durations. By comparing the contributions of different molecules, I aim to identify mechanistic principles that can be tested experimentally.",
+        "My long-term goal is to establish a design principle for the electrophysiological organization of neuropsychiatric states. I envision representing neuronal firing properties and ion-channel characteristics within a multidimensional parameter space, accounting for distributions and heterogeneity across cells. Such a framework could help characterize disorders such as major depression, bipolar disorder, and schizophrenia. Building on the mathematical and experimental approaches developed through sleep research, I hope to link molecular mechanisms, neural activity, and psychiatric symptoms."
       ],
       "piano_sections": [
         {
@@ -647,22 +640,23 @@
       "name": "Tomohide R. Sato",
       "role": "Physician-scientist / Pianist",
       "bio": [
-        "I investigate emergent dynamics across biological systems, from sleep and brain states to disease physiology. Through clinical medicine, electrophysiology, and mathematical modeling, I explore how biological states are generated, maintained, and transformed.",
-        "I am currently a resident physician at Kurume University Hospital, a PhD student in Systems Pharmacology at the Graduate School of Medicine, The University of Tokyo, and a Doctoral Fellow A at the Kurume University Institute of Molecular Life Science."
+        "My research centers on sleep and the neural dynamics underlying brain states. Drawing on electrophysiology, mathematical modeling, and clinical medicine, I seek principles that connect molecular mechanisms, neural circuits, and psychiatric disorders.",
+        "I am currently a resident physician at Kurume University Hospital, a PhD student in Systems Pharmacology at the Graduate School of Medicine, The University of Tokyo, and a Doctoral Fellow A at the Kurume University Institute of Molecular Life Science.",
+        "In my clinical research, I have analyzed glucose time-series data, including data from a case of insulinoma, and studied individual cases of kidney disease and breast cancer. The experience of quantifying clinical trajectories and treatment responses informs how I formulate research questions."
       ],
-      "research_intro": "Understanding the principles of brain-state transitions through sleep, and connecting those insights to psychiatric and metabolic disorders. Sleep is both a research target and a foundation for understanding how biological systems change over time.",
+      "research_intro": "Using sleep as a model system, I investigate how brain states emerge, persist, and transition. My aim is to identify the molecular and circuit mechanisms that govern these dynamics and use them to understand psychiatric disorders.",
       "topics": [
         {
           "title": "Sleep & neuronal dynamics",
           "text": "I use mathematical models of Na⁺ dynamics to study up–down neuronal firing and slow-wave oscillations. From single neurons to neural circuits, I investigate how sleep and wakefulness emerge across biological scales."
         },
         {
-          "title": "Brain states & psychiatry",
-          "text": "Building on sleep research, I aim to understand psychiatric disorders through the regulation of brain states. I am interested in connecting neuronal activity and circuit dynamics with the changes observed in clinical practice."
+          "title": "Ion channels, signaling & neuronal activity",
+          "text": "I aim to quantify the electrophysiological properties of ion channels and use mathematical models and experiments to determine how changes in channel function and intracellular signaling shape neuronal firing."
         },
         {
-          "title": "Metabolism, whole-body physiology & biological dynamics",
-          "text": "I study metabolic regulation, disease progression, and responses to treatment as processes of biological regulation that unfold over time. By quantifying the time courses of sustained states, gradual changes, and abrupt transitions, I aim to understand the regulatory mechanisms that underlie them."
+          "title": "Brain states & psychiatry",
+          "text": "My long-term goal is to characterize brain states quantitatively by integrating neuronal firing properties, their molecular determinants, and cell-to-cell heterogeneity, and thereby uncover electrophysiological principles underlying psychiatric disorders."
         }
       ],
       "piano_intro": "I have played the piano since the age of four. Alongside my work as a physician, I continue to perform and occasionally have the opportunity to play on stage. I am interested in how music can contribute to medicine and to the people it serves. Performing at medical gatherings, including the 2026 banquet of the Japanese Society for Inherited Metabolic Diseases and the Asian Symposium, is one way I bring music into the communities I work with as a physician and researcher.",
