@@ -673,6 +673,15 @@
       "url": "https://www.kireports.org/article/S2468-0249(26)00543-7/fulltext"
     },
     {
+      "category": "case_report",
+      "year": "2026",
+      "title": "From Serial Endoscopic Polypectomy to Total Gastrectomy for Diffuse Gastric Polyposis in SMAD4-Related Juvenile Polyposis Syndrome: A Longitudinal Case Report.",
+      "authors": "Sato TR, Fukunaga S, Isobe T, Tanaka Y, Kaku H, Takedatsu H, Koga H, Kawaguchi T.",
+      "corresponding_author": "Sato TR",
+      "status": "Under revision",
+      "status_ja": "改訂中（Under revision）"
+    },
+    {
       "year": "2025",
       "category": "original",
       "title": "A design principle for neuronal firing with up-down oscillation through Na⁺ dynamics.",
@@ -706,14 +715,5 @@
     "cv": "/assets/documents/Tomohide_R_Sato.pdf?v=20261126",
     "youtube": "https://www.youtube.com/watch?v=6tgS6vIekGo"
   },
-  "manuscripts": [
-    {
-      "title": "From Serial Endoscopic Polypectomy to Total Gastrectomy for Diffuse Gastric Polyposis in SMAD4-Related Juvenile Polyposis Syndrome: A Longitudinal Case Report.",
-      "authors": "Sato TR, Fukunaga S, Isobe T, Tanaka Y, Kaku H, Takedatsu H, Koga H, Kawaguchi T.",
-      "status": "Under revision.",
-      "status_ja": "査読コメントに対応中（Under revision）。",
-      "year": 2026,
-      "corresponding_author": "Sato TR"
-    }
-  ]
+  "manuscripts": []
 }

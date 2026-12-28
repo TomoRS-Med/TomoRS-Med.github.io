@@ -148,7 +148,16 @@ def publication_list(lang):
         for p in DATA["publications"]:
             if p.get("category", "original") != category:
                 continue
-            title, authors, journal = [p.get(k + '_ja', p[k]) if lang == 'ja' else p[k] for k in ['title', 'authors', 'journal']]
+            title = p.get('title_ja', p['title']) if lang == 'ja' else p['title']
+            authors = p.get('authors_ja', p['authors']) if lang == 'ja' else p['authors']
+            if p.get('status'):
+                status = p.get('status_ja', p['status']) if lang == 'ja' else p['status']
+                corresponding = p.get('corresponding_author')
+                if corresponding:
+                    authors = authors.replace(corresponding, corresponding + '†', 1)
+                publications.append(f'<li class="publication"><time datetime="{p["year"]}">{p["year"]}</time><div><h3>{escape(title)}</h3><p class="publication-authors">{escape(authors)}</p><p class="publication-journal">{escape(status)}</p></div></li>')
+                continue
+            journal = p.get('journal_ja', p['journal']) if lang == 'ja' else p['journal']
             actions = [link(p['url'], t['article'] + ' ↗', 'text-link', True)]
             for k in ['press', 'code']:
                 if k in p:
@@ -157,23 +166,6 @@ def publication_list(lang):
         if publications:
             rendered.append(f'<h3 class="small-heading publication-category" style="margin-top:{28 if rendered else 0}px">{escape(heading)}</h3><ol class="publication-list">' + ''.join(publications) + '</ol>')
     return ''.join(rendered)
-
-
-def manuscript_heading(lang):
-    return '投稿済み論文' if lang == 'ja' else 'Submitted Manuscripts'
-
-
-def manuscript_list(lang):
-    entries = []
-    for manuscript in DATA.get('manuscripts', []):
-        status = manuscript.get('status_ja', manuscript['status']) if lang == 'ja' else manuscript['status']
-        authors = manuscript["authors"]
-        if manuscript.get("corresponding_author"):
-            author = manuscript["corresponding_author"]
-            authors = authors.replace(author, author + '†', 1)
-        entries.append(f'<li class="publication"><time datetime="{manuscript["year"]}">{manuscript["year"]}</time><div><h3>{escape(manuscript["title"])}</h3><p class="publication-authors">{escape(authors)}</p><p class="publication-journal">{escape(status)}</p></div></li>')
-    note = ('† 責任著者' if lang == 'ja' else '† Corresponding author') if any(m.get('corresponding_author') for m in DATA.get('manuscripts', [])) else ''
-    return '<ol class="publication-list manuscript-list">' + ''.join(entries) + '</ol>' + (f'<p class="correspondence">{note}</p>' if note else '')
 
 
 def home(lang):
@@ -191,7 +183,6 @@ def home(lang):
     correspondence = '† 責任著者' if lang == 'ja' else '† Corresponding author'
     pub_links = link(LINKS['google_scholar'], 'Google Scholar ↗', 'text-link', True) + link(cv_path(lang) + '#cv-3' if lang == 'en' else cv_path(lang) + '#cv-1', t['conferences'] + ' →', 'text-link')
     body += section(lang, 'publications', publication_list(lang) + f'<p class="correspondence">{correspondence}</p><div class="inline-links">{pub_links}</div>')
-    body += section(lang, 'manuscripts', manuscript_list(lang))
     performances, awards, courses = d['piano_sections']
     photo_alt = 'ホールでグランドピアノを演奏する佐藤智英' if lang == 'ja' else 'Tomohide R. Sato playing a grand piano in a concert hall'
     selected_indexes = [1, 0, 2] if lang == 'ja' else [0, 1, 2]
@@ -241,7 +232,7 @@ def cv(lang):
     for i, s in sections:
         if s['title'] == conference_title:
             correspondence = '† 責任著者' if lang == 'ja' else '† Corresponding author'
-            content = publication_list(lang) + f'<p class="correspondence">{correspondence}</p><h3 id="cv-manuscripts" class="small-heading">{manuscript_heading(lang)}</h3>' + manuscript_list(lang)
+            content = publication_list(lang) + f'<p class="correspondence">{correspondence}</p>'
             body += f'<section id="cv-publications" class="cv-section" aria-labelledby="cv-heading-publications"><h2 id="cv-heading-publications">{t["publications"]}</h2><div>{content}</div></section>'
         body += f'<section id="cv-{i}" class="cv-section" aria-labelledby="cv-heading-{i}"><h2 id="cv-heading-{i}">{escape(s["title"])}</h2>{timeline(s["entries"])}</section>'
     body += f'<div class="return-link">{link(home_path(lang), t["back"] + " →", "text-link")}</div></div>'
