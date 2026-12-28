@@ -183,10 +183,15 @@ def home(lang):
     body += section(lang, 'manuscripts', manuscript_list(lang))
     performances, awards, courses = d['piano_sections']
     photo_alt = 'ホールでグランドピアノを演奏する佐藤智英' if lang == 'ja' else 'Tomohide R. Sato playing a grand piano in a concert hall'
-    piano = f'<p class="lead piano-intro">{escape(d["piano_intro"])}</p><figure class="piano-photo"><img src="/assets/img/IMG_8331.jpeg" alt="{photo_alt}" width="1512" height="2048" loading="lazy" decoding="async"></figure><h3 class="small-heading">{escape(performances["title"])}</h3>{timeline(performances["entries"])}'
-    for s in [awards, courses]:
-        piano += f'<details class="reading-details"><summary>{escape(s["title"])}<span aria-hidden="true">+</span></summary>{timeline(s["entries"])}</details>'
-    piano += f'<div class="performance-link">{link(LINKS["youtube"], t["watch"] + " ↗", "text-link", True)}<p>{escape(t["performance"])}</p></div>'
+    selected_indexes = [1, 0, 9] if lang == 'ja' else [0, 1, 9]
+    selected = [awards["entries"][i] for i in selected_indexes]
+    remaining = [entry for i, entry in enumerate(awards["entries"]) if i not in selected_indexes]
+    selected_title = '主な受賞歴' if lang == 'ja' else 'Selected awards'
+    remaining_title = 'その他の受賞歴' if lang == 'ja' else 'Other awards'
+    video_title = '第22回ショパン国際ピアノコンクール in Asia 演奏動画' if lang == 'ja' else 'Chopin International Piano Competition in Asia performance'
+    piano = f'<p class="lead piano-intro">{escape(d["piano_intro"])}</p><h3 class="small-heading">{selected_title}</h3>{timeline(selected)}<details class="reading-details"><summary>{remaining_title}<span aria-hidden="true">+</span></summary>{timeline(remaining)}</details><figure class="piano-photo" style="margin-top:30px"><img src="/assets/img/IMG_8331.jpeg" alt="{photo_alt}" width="1512" height="2048" loading="lazy" decoding="async"></figure>'
+    piano += f'<div class="performance-link" style="margin-top:0;margin-bottom:42px"><iframe src="https://www.youtube-nocookie.com/embed/6tgS6vIekGo" title="{video_title}" width="560" height="315" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen style="display:block;width:100%;height:auto;aspect-ratio:16/9;border:0;background:#000;margin:0 0 16px"></iframe>{link(LINKS["youtube"], t["watch"] + " ↗", "text-link", True)}<p>{escape(t["performance"])}</p></div><h3 class="small-heading">{escape(performances["title"])}</h3>{timeline(performances["entries"])}'
+    piano += f'<details class="reading-details"><summary>{escape(courses["title"])}<span aria-hidden="true">+</span></summary>{timeline(courses["entries"])}</details>'
     body += section(lang, 'piano', piano)
     lecture_image = '1a.jpeg' if lang == 'ja' else '1a_en.jpeg'
     lecture = f'<a class="lecture-image" href="{lecture_path(lang)}" aria-label="{t["read_lecture"]}"><img src="/assets/img/{lecture_image}" alt="From Brain Whisper to Human Experience" width="1920" height="1080" loading="lazy" decoding="async"></a><p class="eyebrow">{escape(t["lecture_date"])}</p><h3 class="lecture-title">From Brain Whisper<br>to Human Experience</h3><p>{escape(d["lecture_intro"])}</p>{link(lecture_path(lang), t["read_lecture"] + " →", "text-link")}'
