@@ -137,15 +137,26 @@ def section(lang, key, content, cls=""):
 
 def publication_list(lang):
     t = TEXT[lang]
-    publications = []
-    for p in DATA["publications"]:
-        title, authors, journal = [p.get(k + '_ja', p[k]) if lang == 'ja' else p[k] for k in ['title', 'authors', 'journal']]
-        actions = [link(p['url'], t['article'] + ' ↗', 'text-link', True)]
-        for k in ['press', 'code']:
-            if k in p:
-                actions.append(link(p[k], t[k] + ' ↗', 'text-link', True))
-        publications.append(f'<li class="publication"><time datetime="{p["year"]}">{p["year"]}</time><div><h3>{escape(title)}</h3><p class="publication-authors">{escape(authors.rstrip("."))}†.</p><p class="publication-journal">{escape(journal)} · {p["year"]}</p><div class="inline-links">{"".join(actions)}</div></div></li>')
-    return '<ol class="publication-list">' + ''.join(publications) + '</ol>'
+    groups = [
+        ("original", "原著論文" if lang == "ja" else "Original Articles"),
+        ("case_report", "症例報告" if lang == "ja" else "Case Reports"),
+        ("review", "総説" if lang == "ja" else "Reviews"),
+    ]
+    rendered = []
+    for category, heading in groups:
+        publications = []
+        for p in DATA["publications"]:
+            if p.get("category", "original") != category:
+                continue
+            title, authors, journal = [p.get(k + '_ja', p[k]) if lang == 'ja' else p[k] for k in ['title', 'authors', 'journal']]
+            actions = [link(p['url'], t['article'] + ' ↗', 'text-link', True)]
+            for k in ['press', 'code']:
+                if k in p:
+                    actions.append(link(p[k], t[k] + ' ↗', 'text-link', True))
+            publications.append(f'<li class="publication"><time datetime="{p["year"]}">{p["year"]}</time><div><h3>{escape(title)}</h3><p class="publication-authors">{escape(authors.rstrip("."))}†.</p><p class="publication-journal">{escape(journal)} · {p["year"]}</p><div class="inline-links">{"".join(actions)}</div></div></li>')
+        if publications:
+            rendered.append(f'<h3 class="small-heading publication-category" style="margin-top:{28 if rendered else 0}px">{escape(heading)}</h3><ol class="publication-list">' + ''.join(publications) + '</ol>')
+    return ''.join(rendered)
 
 
 def manuscript_heading(lang):

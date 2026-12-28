@@ -666,6 +666,7 @@
   "publications": [
     {
       "year": "2026",
+      "category": "case_report",
       "title": "Successful use of LDL apheresis in cyclosporine-resistant nephrotic syndrome: a case report with mechanistic insights.",
       "authors": "Sato TR, Hori C, Wada Y, Nakano K, Kodama G, Taguchi K, Shibata R, Fukami K.",
       "journal": "Kidney International Reports",
@@ -673,6 +674,7 @@
     },
     {
       "year": "2025",
+      "category": "original",
       "title": "A design principle for neuronal firing with up-down oscillation through Na⁺ dynamics.",
       "authors": "Sato TR, Ode KL, Kinoshita FL, Ueda HR.",
       "journal": "iScience",
@@ -682,6 +684,7 @@
     },
     {
       "year": "2025",
+      "category": "review",
       "title": "Sleep-related examinations.",
       "title_ja": "睡眠医療関連検査.",
       "authors": "Sato TR, Kishi A, Ode KL, Ueda HR.",
